@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Contract project metadata",
+  "type": "object",
+  "required": ["name","version"],
+  "properties": {
+    "name": {"type": "string"},
+    "slug": {"type": "string"},
+    "version": {"type": "string"},
+    "description": {"type": "string"},
+    "authors": {"type": "array", "items": {"oneOf": [{"type":"string"},{"type":"object","properties":{"name":{"type":"string"}},"required":["name"],"additionalProperties":true}]}},
+    "license": {"type": "string"},
+    "repository": {"type": "string"},
+    "tags": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,10 @@
+name: Example Contract
+slug: example-contract
+version: 0.1.0
+description: An example contract created from the template
+authors:
+  - name: Example Maintainer
+license: MIT
+repository: https://github.com/your-org/example-contract
+tags:
+  - example
